@@ -6,7 +6,7 @@ A Pokémon-inspired landing page featuring **Pikachu**, designed as a frontend d
 
 ## 📸 Project Preview
 
-![Pokémon Landing Page Preview]([screenshots/pokemon-landing-page-preview.png](https://github.com/sandeepshah87/Pokemon-gen1-landing-page/blob/main/pokemon-landing-page-preview.png))
+![Pokémon Landing Page Preview](pokemon-landing-page-preview.png)
 
 ---
 
